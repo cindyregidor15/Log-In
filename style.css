@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ---- BACKGROUND ---- */
+body {
+    height: 100vh;
+    background: url("Big Hero Six.jpg") repeat center center;
+    background-size: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+/* ---- GLASS CARD ---- */
+.form-card {
+    width: 350px;
+    padding: 35px 25px;
+    background: rgba(12, 12, 12, 0.15);
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(7, 6, 6, 0.3);
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+    position: relative;
+}
+
+/* ---- FORMS ---- */
+.form { display: none; }
+.form.active { display: block; }
+
+h2 {
+    text-align: center;
+    color: rgb(26, 23, 23);
+    margin-bottom: 25px;
+}
+
+.input-box {
+    margin-bottom: 18px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-bottom: 2px solid rgba(59, 58, 58, 0.7);
+    background: transparent;
+    color: #2e2c2c;
+    font-size: 15px;
+    outline: none;
+}
+
+
+/* ---- OPTIONS ---- */
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0 15px;
+    color: rgb(42, 38, 38);
+    font-size: 13px;
+}
+
+.options a {
+    color: #f1e3e3;
+    text-decoration: none;
+    opacity: .8;
+}
+
+/* ---- BUTTON ---- */
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: black;
+    color: rgb(240, 206, 206);
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    opacity: .8;
+}
+
+/* ---- SWITCH LINKS ---- */
+.switch {
+    margin-top: 20px;
+    text-align: center;
+    color: rgb(47, 45, 45);
+    font-size: 14px;
+}
+
+.switch span {
+    color: rgb(26, 25, 25);
+    text-decoration: underline;
+    cursor: pointer;
+}
